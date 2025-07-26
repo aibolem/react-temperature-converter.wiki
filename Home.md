@@ -1,5 +1,22 @@
 [Welcome to the react-temperature-converter wiki!](https://github.com/aibolem/react-temperature-converter/wiki/Home)
 
+I try to remembær the truth hided in our genetic code or kod, by that way was wroted or skriven böker or books. I belive things I love and learned enought to keep them love and serve on sience stage or nivå. I also think, that Celsius (with Celsius we decide if man or woman is health or not) is to short to give whole information about body. For example if in stomaq is some influence 0.4 grader are to short to save lives. 
+
+My grand parant and many generarition back was ARTZ, doktors, вРАЧи и ЛекаРЯR sö väl läkare ...
+
+... we had Mikrobsöcher and many things leaved to pupils (elever), but it like a to find destination in the so called 3de space or Isometri: uPp or down, there or here, mm ...
+
+greater range of temperature gives more range to explore body. It's like in Chemistry, different process have own temperature ranges ... same in stomaque ... different infections and influensas have to have different wider temp ranges ... today we can get tmperature even for each pixel on the screen why not in bauch or magen even stomaque ... each languages have own scientific dimensions ...
+
+maybe if we moving in gene by time (so called Time = group ) or O/I R; RIO, somwhere .... it like a peoples greed. They think time is money and incriace ranges; but if we moving in gene, there dominant are sun & moon and even other planets or moons and also other solar systems. 
+
+ I focused
+
+![image](https://github.com/user-attachments/assets/21390928-15d6-4f46-acb6-e5270e6b1aed)
+![image](https://github.com/user-attachments/assets/af535bfd-7225-4d0a-bc77-d25c482e89cf)
+![image](https://github.com/user-attachments/assets/e8ab1246-98c6-4e75-b821-e4423834c96c)
+![image](https://github.com/user-attachments/assets/1a7b3de8-a9b8-47f0-99b5-749baab3c434)
+
 https://aibolem.github.io/react-temperature-converter/
 
 The Rankine (°R) scale is the absolute temperature scale related to the Fahrenheit (°F) scale, and both scales have the same size unit of temperature. The two scales are related by the equation °R = °F + 459.67. The freezing point of water occurs at 491.67 °R, whereas its boiling point occurs at 671.67 °R.
