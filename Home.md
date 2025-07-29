@@ -1,6 +1,6 @@
 [Welcome to the react-temperature-converter wiki!](https://github.com/aibolem/react-temperature-converter/wiki/Home)
 
-:UN:
+
 
 I try to remembær the truth hided in our genetic code or kod, by that way was wroted or skriven böker or books. I belive things I love and learned enought to keep them love and serve on sience stage or nivå. I also think, that Celsius (with Celsius we decide if man or woman is health or not) is to short to give whole information about body. For example if in stomaq is some influence 0.4 grader are to short to save lives. 
 
