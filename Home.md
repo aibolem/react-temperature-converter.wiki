@@ -31,8 +31,19 @@ The Rankine (°R) scale is the absolute temperature scale related to the Fahrenh
 
 ![image](https://github.com/user-attachments/assets/3f6f2dd3-a796-4ace-892e-87e7fd5e3e90)
 
+[Пламя свечи (i) и Любое 🔥 ПРЛАмЯRc: овЛАДАютъ массой, как и свет в бвоЛЬшых ⛐ скоЛичестьвах ПРимеР в скАРртинках: в условиях гравитации; в условиях невесомости](https://n-t.ru/tp/nr/pn.htm)
+
 [<img width="386" height="300" alt="image" src="https://github.com/user-attachments/assets/e0874a8e-b760-4e6f-a592-ef149fdbe5f7" />
 ](https://n-t.ru/tp/nr/pn.htm)
+
+Горящий вращающийся диск
+
+зажгли пластиковый диск размером чуть больше компакт-диска. Диск подожгли в центре, и пламя распространялось к его периферии. Когда диск начали вращать с частотой от 2-х до 20 оборотов/с, пламя приняло форму запятой и стало перемещаться в направлении противоположном вращению.
+
+<img width="414" height="94" alt="image" src="https://github.com/user-attachments/assets/60e7794c-b530-4381-9de6-f13c524582a7" />
+
+JoµRн²იЛ н"იckA.г. и TEX (*mEx*)
+
 
 hjuller om buller inom ... er?
 
