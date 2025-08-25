@@ -31,6 +31,9 @@ The Rankine (°R) scale is the absolute temperature scale related to the Fahrenh
 
 ![image](https://github.com/user-attachments/assets/3f6f2dd3-a796-4ace-892e-87e7fd5e3e90)
 
+[<img width="386" height="300" alt="image" src="https://github.com/user-attachments/assets/e0874a8e-b760-4e6f-a592-ef149fdbe5f7" />
+](https://n-t.ru/tp/nr/pn.htm)
+
 hjuller om buller inom ... er?
 
 [![image](https://github.com/user-attachments/assets/c3fc4c77-97a5-451e-a1b3-3677a0b7479c)
