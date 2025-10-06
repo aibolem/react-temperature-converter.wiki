@@ -1,5 +1,12 @@
 [Welcome to the react-temperature-converter wiki!](https://github.com/aibolem/react-temperature-converter/wiki/Home)
 
+TEMPHERATvuRE: what great abreviation for time, energy, pressure, heat'z, Velocity mm ... as we know any flyng object or maschine need to know all that items and many moore to calculate tempo ... in different speed_Å or срёды hÅбитОвания ... 
+
+As we know about file or book get from network or uPpload to net, like that easy was to our great parant to calculate different directions untill arrival or after ankunft (depart; they try that I do not liked word deppart, wich has roots from deР_ПАРтноЙ) 
+
+
+⚯
+
 [Internationella_måttenhetssystemet Si or Ci @All Си ](https://sv.wikipedia.org/wiki/Internationella_måttenhetssystemet)
 
 [<img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/b2ad6504-7d62-479e-aa82-bb8782b0974a" />](https://sv.wikipedia.org/wiki/Internationella_måttenhetssystemet)
