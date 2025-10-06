@@ -1,6 +1,14 @@
 [Welcome to the react-temperature-converter wiki!](https://github.com/aibolem/react-temperature-converter/wiki/Home)
 
-TEMPHERATvuRE: what great abreviation for time, energy, pressure, heat'z, Velocity mm ... as we know any flyng object or maschine need to know all that items and many moore to calculate tempo ... in different speed_Å or срёды hÅбитОвания ... 
+<img width="785" height="668" alt="ASI" src="https://github.com/user-attachments/assets/86b11b54-aaaf-41f6-a292-aa391d568230" />
+
+
+TEMPHERATvuRE: what great abreviation for time, energy, pressure, heat'z, Velocity mm ... as we know any flyng object or maschine need to know all that items and many moore to calculate tempo ... in different speed_Å or срёды hÅбитОвания ... humidity & mm
+
+image from my daly messures, untill my computer has started difficulties
+
+<img width="1366" height="768" alt="Screenshot_20250309-145459" src="https://github.com/user-attachments/assets/7f310a7d-d153-4d46-9ecd-be6249bd0673" />
+
 
 As we know about file or book get from network or uPpload to net, like that easy was to our great parant to calculate different directions untill arrival or after ankunft (depart; they try that I do not liked word deppart, wich has roots from deР_ПАРтноЙ) 
 
