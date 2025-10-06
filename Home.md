@@ -49,6 +49,8 @@ LÄRLANd senare LAPLANd ... so, about leather, with finisched presentation ... I
 
 Internationella måttenhetssystemet eller SI från franskans "Système International d'Unités" (ofta ses även den tautologiska sammansättningen SI-systemet), är en internationell standard för måttenheter och prefix. Måttsystemet bygger på ett antal grundenheter som är noggrant definierade.
 
+long time I guess that when we discover planet it have to be simpe understand its real epoque by temperature and speqtral messures ... 
+
 <img width="600" height="440" alt="image" src="https://github.com/aibolem/react-temperature-converter/blob/master/docs/static/media/019_big.jpg"/>
 
 I try to remembær the truth hided in our genetic code or kod, by that way was wroted or skriven böker or books. I belive things I love and learned enought to keep them love and serve on sience stage or nivå. I also think, that Celsius (with Celsius we decide if man or woman is health or not) is to short to give whole information about body. For example if in stomaq is some influence 0.4 grader are to short to save lives. 
