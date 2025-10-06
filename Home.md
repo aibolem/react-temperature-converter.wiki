@@ -1,5 +1,47 @@
 [Welcome to the react-temperature-converter wiki!](https://github.com/aibolem/react-temperature-converter/wiki/Home)
 
+[Internationella_måttenhetssystemet Si or Ci @All Си ](https://sv.wikipedia.org/wiki/Internationella_måttenhetssystemet)
+
+[<img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/b2ad6504-7d62-479e-aa82-bb8782b0974a" />](https://sv.wikipedia.org/wiki/Internationella_måttenhetssystemet)
+
+[<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/34a9642e-e0e1-4ed7-9f2d-2b3c531d484d" />](https://fr.wikipedia.org/wiki/Système_international_d%27unités)
+
+
+[Système_international_d'unités](https://fr.wikipedia.org/wiki/Système_international_d%27unités)
+
+[Международная_система_единиц](https://ru.wikipedia.org/wiki/Международная_система_единиц)
+
+[<img width="500" height="254" alt="image" src="https://github.com/user-attachments/assets/ce08b775-f4a1-414e-925c-f307f3270433" />](https://ru.wikipedia.org/wiki/Международная_система_единиц)
+
+Даты перехода на метрическую систему. Страны, которые не приняли систему СИ в качестве основной или единственной (Либерия, Мьянма, США), отмечены чёрным цветом. Страны, по которым нет данных — серым
+
+
+So, by my so called genetic remembæring  initiated by my grand parants, whos circles 🔵 ⭕ was concentred at Caucasian BÆRg Massives by Chess "Rochade" "Castling" "Roque" (échecs), when agro sciense & cultural groups was sent to that region, where they has had genetic roots and bring over there, Debtist Clinics or Wemen Colsuntation Cabinets, Chemical Labs, Zoo-Veterinar-Institute and many more. 
+
+So, my interest are to remembær enought for creation of whater generated system based on enorme light & data converting to different elementars or even composites ... for that was done too heavy job by our roots and by those roots too. when we watching TV 📺 at so called Soviet Union or CCCP we knew that everything was "secretised" by peoples in different roles. Thousand years ago was created first computers using sky-maschines or how we call sputnicas & satelites which was out of service and falling to ground ... when our grand parants ziel was a სიხარულიჼЛАгОhмm for peuples turned to "p-sycho logo", leather different Histerics was synthesed with that, like golden rusch or other squaller based кирка ⛏ sallings; where one looking for "selfcreated" gold, or others "selfcreated" dentist cristalls for budget tooth, initiated by our great 'oPpa', when he start creating of medical insurance & pharmacologic institutes & ecohomeica lather economica: gennetic contact of east & west by Ecaterine & Irakli or even dosens of different pseudonimes ... and all was done for public & relations ... first computers and attachment to them on Orbit was biogenetysk. 
+
+for me is interesting to recreate what and how my large parants done all over the world. created satiric brands like RANGEIMLOΛER or RANGEIMLOVER ...
+
+RANGE ROVER ... I want to say, that when our nannys saw ЮРИЙ ГАГАРИН flyng to SPACE, it could be retranslation or remake of older evrikas ... 
+
+people write about robots & microbsöcher research became open public Micro-Soft, but not programs was the ziel, but comfortable habitat of every human beans. 
+
+When I listening different a-books or e-books, I understand, that many alegories was made for microbiologic world ... Scenarios for drawing films for 
+
+education with images of human organism frendly baccilas or blood parts, bordeaux and rouge or red, wich are Arteric & Venic blood and it's mixing in our organismes became reason to divide societys for same collored uniformed guards, whos first missions was to bring feed (food) to heavyreached places ...
+
+So what we have today is non served SPACE CRAFT called different. What are CARITALYSM or REVOL 🔅 LJUS? 
+
+I learned whery nearby Aurora Borjaljus, I know people named SAMES and lived with theme, listened tose legends and how they was to thankfull to probably scientific man, who discovered firs METAL or Ferrum MINE. Thay bringing out material with raindairs and to Stockholm there are more then 1800 km. 
+
+400 km motorways  ⛍ are only in one mine. NORd, there are my roots too from my grand mother ...  But other grandmother are from South-East ...
+
+Very Wæry good remembærings I discover with TOPOgRAFFIcs ART ... Runic scrift was a base for computer command like "run" ... Wikings or Wikнигი (it about ignition system) was not wilde people described in "robothistery" and horn puted to those heads was tradition to drink with that different liquids ... 
+
+LÄRLANd senare LAPLANd ... so, about leather, with finisched presentation ... I can't say now, it will be like to talk about unknown epoqal TB (📺 TV streaming) episode (serial) final, when even beginningare not writen. 
+
+Internationella måttenhetssystemet eller SI från franskans "Système International d'Unités" (ofta ses även den tautologiska sammansättningen SI-systemet), är en internationell standard för måttenheter och prefix. Måttsystemet bygger på ett antal grundenheter som är noggrant definierade.
+
 <img width="600" height="440" alt="image" src="https://github.com/aibolem/react-temperature-converter/blob/master/docs/static/media/019_big.jpg"/>
 
 I try to remembær the truth hided in our genetic code or kod, by that way was wroted or skriven böker or books. I belive things I love and learned enought to keep them love and serve on sience stage or nivå. I also think, that Celsius (with Celsius we decide if man or woman is health or not) is to short to give whole information about body. For example if in stomaq is some influence 0.4 grader are to short to save lives. 
