@@ -92,6 +92,7 @@ https://aibolem.github.io/react-temperature-converter/
 The Rankine (°R) scale is the absolute temperature scale related to the Fahrenheit (°F) scale, and both scales have the same size unit of temperature. The two scales are related by the equation °R = °F + 459.67. The freezing point of water occurs at 491.67 °R, whereas its boiling point occurs at 671.67 °R.
 
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e88819d5-d06a-4902-b330-35acf0b4c55e" />
 
 
 ![image](https://github.com/user-attachments/assets/17e50c92-c59f-415d-9ff7-e4302fcec239)
