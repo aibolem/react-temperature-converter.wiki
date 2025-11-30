@@ -5,6 +5,15 @@
 
 TEMPHERATvuRE: what great abreviation for time, energy, pressure, heat'z, Velocity mm ... as we know any flyng object or maschine need to know all that items and many moore to calculate tempo ... in different speed_Å or срёды hÅбитОвания ... humidity & mm
 
+discussion:
+
+https://www.facebook.com/nukri.nukridze.3/posts/pfbid02RvXJdYSSnuinXruzNX2XZumWzUraDs4Lz6qjtxHADrD3xVEUVaY4EUqSfqzteLEol
+
+```
+ეგ კი არა და უყურე რა ხდება: TemPVERAThuR = სიჩქარის აღნიშვნა და არა მხოლოდ სიცხის heitz фÅRenHEITZ და არა (Farenheit) ... ჯერ მხოლოდ აბრევიატურა TEMP = Tid დრო, E ენერგია, M მასსა, P წნევა Pressure, V სიჩქარე velocity ... თუ დამეხმარებით აი ამ პრიბორის განხილვაში დეტალურად, ვინაიდან фარენჰეიტცზ არის და ცელსიუსიც რას ოსმოსის თეორიიდან არის ... ვეძებ რეალურად მოაძროვნე ხალხს და არა ნომოსაპიესებს ... ტყუილი რადიო ტელე რეტრანსლაციამ იონოსფერო 80დან 800კმ დე გაზარდა, რაც ლინძის ეფექტს ქმნის და შემდეგი ვენერა უკვე რიგშია ... პლანეტა არ ეწოდება, თუ იქ პლანტაჟები იოხ ... ასე რომ ეს მთვარე არც თუ ისე პლანეტაა ... მაგრამ გეოსპატიალური დვორბიტა ვარსკვლავეთის კარიბჭის ექვივალენტია ... და მაგაზე მუშაობდა ჩვენი მამა A.g.Løв რომელიც გაუხმაურებლობის ფურცლის გამო სულ სხვა რამ უწევდა რომ ეთქვა ...
+
+```
+
 image from my daly messures, untill my computer has started difficulties
 
 <img width="1366" height="768" alt="Screenshot_20250309-145459" src="https://github.com/user-attachments/assets/7f310a7d-d153-4d46-9ecd-be6249bd0673" />
