@@ -1,5 +1,9 @@
 [Welcome to the react-temperature-converter wiki!](https://github.com/aibolem/react-temperature-converter/wiki/Home)
 
+I guess or remembær TEmPhhERATuRAg are abreviature for a Tid ⌚; ENERgi; mass; PRESSuRE; heatz; Humidity;   ... mm ...
+
+https://aibolem.github.io/react-temperature-converter/
+
 <img width="785" height="668" alt="ASI" src="https://github.com/user-attachments/assets/86b11b54-aaaf-41f6-a292-aa391d568230" />
 
 
