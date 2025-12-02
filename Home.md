@@ -1,5 +1,7 @@
 [Welcome to the react-temperature-converter wiki!](https://github.com/aibolem/react-temperature-converter/wiki/Home)
 
+lokalt:  E:\Users\**\Pictures\Solar Audio\bAR_und_AiR_PreessuRE_bewegung_hastighetz
+
 I guess or remembær TEmPhhERATuRAg are abreviature for a Tid ⌚; ENERgi; mass; PRESSuRE; heatz; Humidity;   ... mm ...
 
 medan ÅRenHeitz = ÅR på heitz eller hitze och tid, ÅR; Tålkad från Physic Chemie d'wÅRdginal Pycckuü Лет = Лёт = flögg (flygg ✈) ... då CAmA-Лёт flygger ej selbst, men det som fölk tänkt att flögg selbst könte vara ERdE, JoRdET, eller JoRdSATёЛиТЕР, JoRdCAmёЛиТЕР vilka hela tider typ ramlar i yttan runt omkring 🌏 JoRdET, men endå, då fanns gen, vilka styr de och utan något knappar, men så kallad button var geN_OPpA anknyttet folk, vilka hjälpt att justera det samelitter, vilka justerat elfältet ... det är jätte svårt att explikera allt så här, men hoppas att ej bara NOmosapiess blev, sönst MÄNNISKA TÄNKANdE ... heller närståender till det vettenskappliga cirklar heller! 
