@@ -2,6 +2,12 @@
 
 I guess or remembær TEmPhhERATuRAg are abreviature for a Tid ⌚; ENERgi; mass; PRESSuRE; heatz; Humidity;   ... mm ...
 
+medan ÅRenHeitz = ÅR på heitz eller hitze och tid, ÅR; Tålkad från Physic Chemie d'wÅRdginal Pycckuü Лет = Лёт = flögg (flygg ✈) ... då CAmA-Лёт flygger ej selbst, men det som fölk tänkt att flögg selbst könte vara ERdE, JoRdET, eller JoRdSATёЛиТЕР, JoRdCAmёЛиТЕР vilka hela tider typ ramlar i yttan runt omkring 🌏 JoRdET, men endå, då fanns gen, vilka styr de och utan något knappar, men så kallad button var geN_OPpA anknyttet folk, vilka hjälpt att justera det samelitter, vilka justerat elfältet ... det är jätte svårt att explikera allt så här, men hoppas att ej bara NOmosapiess blev, sönst MÄNNISKA TÄNKANdE ... heller närståender till det vettenskappliga cirklar heller! 
+
+Tack!
+
+Lee b. (b=nottaჼ ßene)
+
 https://aibolem.github.io/react-temperature-converter/
 
 <img width="785" height="668" alt="ASI" src="https://github.com/user-attachments/assets/86b11b54-aaaf-41f6-a292-aa391d568230" />
