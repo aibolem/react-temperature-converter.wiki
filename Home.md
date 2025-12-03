@@ -14,6 +14,8 @@ https://aibolem.github.io/react-temperature-converter/
 
 <img width="785" height="668" alt="ASI" src="https://github.com/user-attachments/assets/86b11b54-aaaf-41f6-a292-aa391d568230" />
 
+to get weather APi @https://api.openweathermap.org/
+
 
 TEMPHERATvuRE: what great abreviation for time, energy, pressure, heat'z, Velocity mm ... as we know any flyng object or maschine need to know all that items and many moore to calculate tempo ... in different speed_Å or срёды hÅбитОвания ... humidity & mm
 
