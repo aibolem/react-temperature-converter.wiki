@@ -51,6 +51,11 @@ As we know about file or book get from network or uPpload to net, like that easy
 
 [<img width="500" height="254" alt="image" src="https://github.com/user-attachments/assets/ce08b775-f4a1-414e-925c-f307f3270433" />](https://ru.wikipedia.org/wiki/Международная_система_единиц)
 
+to enlarge change "545" to 4545 & 982 to 5982
+
+[<img width="545" height="982" alt="image" src="https://github.com/user-attachments/assets/4e7578d4-d5fc-4c42-bbd5-fd4a7307912c" />
+](https://upload.wikimedia.org/wikipedia/commons/8/85/SI_storheter_och_härledningar.png)
+
 Даты перехода на метрическую систему. Страны, которые не приняли систему СИ в качестве основной или единственной (Либерия, Мьянма, США), отмечены чёрным цветом. Страны, по которым нет данных — серым
 
 
